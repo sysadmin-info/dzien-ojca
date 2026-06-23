@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Dzień Ojca</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(#f7d794, #82ccdd);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17324d;
+    }
+
+    .card {
+      width: min(900px, 92vw);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 4rem);
+    }
+
+    p {
+      margin: 12px auto 0;
+      max-width: 680px;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      line-height: 1.5;
+    }
+
+    svg {
+      width: 100%;
+      max-width: 760px;
+      margin: 24px auto;
+      display: block;
+    }
+
+    .wave {
+      animation: waveMove 5s linear infinite;
+    }
+
+    .kayak {
+      animation: kayakMove 7s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    .sun {
+      animation: sunPulse 4s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes waveMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(-80px); }
+    }
+
+    @keyframes kayakMove {
+      0%, 100% { transform: translate(0, 0) rotate(-1deg); }
+      50% { transform: translate(18px, -6px) rotate(1deg); }
+    }
+
+    @keyframes sunPulse {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+
+    .signature {
+      margin-top: 24px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <h1>Tato, wszystkiego najlepszego!</h1>
+
+    <svg viewBox="0 0 900 420" role="img" aria-label="Animowany kajak na rzece">
+      <!-- niebo -->
+      <rect width="900" height="420" fill="#b8e0f2"/>
+
+      <!-- słońce -->
+      <circle class="sun" cx="720" cy="90" r="48" fill="#f6b93b"/>
+
+      <!-- las -->
+      <polygon points="0,230 70,130 140,230" fill="#2d6a4f"/>
+      <polygon points="90,230 170,110 250,230" fill="#1b4332"/>
+      <polygon points="210,230 290,120 370,230" fill="#2d6a4f"/>
+      <polygon points="330,230 420,105 510,230" fill="#1b4332"/>
+      <polygon points="470,230 560,130 650,230" fill="#2d6a4f"/>
+      <polygon points="610,230 700,115 790,230" fill="#1b4332"/>
+      <polygon points="750,230 840,125 930,230" fill="#2d6a4f"/>
+
+      <!-- brzeg -->
+      <rect x="0" y="220" width="900" height="40" fill="#78c6a3"/>
+
+      <!-- rzeka -->
+      <rect x="0" y="250" width="900" height="170" fill="#227c9d"/>
+
+      <!-- fale -->
+      <g class="wave" stroke="#dff9fb" stroke-width="5" fill="none" opacity="0.8">
+        <path d="M0 300 C40 280, 80 320, 120 300 S200 280, 240 300 S320 320, 360 300 S440 280, 480 300 S560 320, 600 300 S680 280, 720 300 S800 320, 840 300 S920 280, 960 300"/>
+        <path d="M20 350 C60 330, 100 370, 140 350 S220 330, 260 350 S340 370, 380 350 S460 330, 500 350 S580 370, 620 350 S700 330, 740 350 S820 370, 860 350 S940 330, 980 350"/>
+      </g>
+
+      <!-- kajak -->
+      <g class="kayak">
+        <ellipse cx="455" cy="305" rx="150" ry="28" fill="#d35400"/>
+        <ellipse cx="455" cy="298" rx="105" ry="17" fill="#e67e22"/>
+
+        <!-- osoba -->
+        <circle cx="455" cy="265" r="22" fill="#f1c27d"/>
+        <rect x="430" y="285" width="50" height="32" rx="12" fill="#0a3d62"/>
+
+        <!-- wiosło -->
+        <line x1="360" y1="245" x2="550" y2="355" stroke="#4b3832" stroke-width="8" stroke-linecap="round"/>
+        <ellipse cx="340" cy="235" rx="28" ry="10" fill="#f8c291" transform="rotate(30 340 235)"/>
+        <ellipse cx="570" cy="365" rx="28" ry="10" fill="#f8c291" transform="rotate(30 570 365)"/>
+      </g>
+    </svg>
+
+    <p>
+      Dziękuję za wszystkie wspólne nurty, zakręty i spokojne przystanie.
+      Niech każda kolejna trasa będzie dobra, bezpieczna i po prostu Twoja.
+    </p>
+
+    <p class="signature">Adrian</p>
+  </main>
+</body>
+</html>
